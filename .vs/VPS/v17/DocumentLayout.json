@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyBuddy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyBuddy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyVoid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:Menus.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:Menus.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyJackalope.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyOfficeWorker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyFae.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyJackalope.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyVoid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyOfficeWorker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:MyFae.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:Events.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB2ED089-DCD3-42B5-9346-F13DB8C437C6}|VPS.vcxproj|solutionrelative:Events.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-26T21:19:32.595Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyBuddy.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.cpp",
+              "RelativeDocumentMoniker": "MyBuddy.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.cpp",
+              "RelativeToolTip": "MyBuddy.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-26T21:19:37.501Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menus.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.cpp",
+              "RelativeDocumentMoniker": "Menus.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.cpp",
+              "RelativeToolTip": "Menus.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-26T21:19:35.979Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Events.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.cpp",
+              "RelativeDocumentMoniker": "Events.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.cpp",
+              "RelativeToolTip": "Events.cpp",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-26T21:19:38.705Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyVoid.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.cpp",
+              "RelativeDocumentMoniker": "MyVoid.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.cpp",
+              "RelativeToolTip": "MyVoid.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-27T18:23:57.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyOfficeWorker.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.cpp",
+              "RelativeDocumentMoniker": "MyOfficeWorker.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.cpp",
+              "RelativeToolTip": "MyOfficeWorker.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-27T18:23:42.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MyJackalope.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.cpp",
+              "RelativeDocumentMoniker": "MyJackalope.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.cpp",
+              "RelativeToolTip": "MyJackalope.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-27T18:23:19.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyFae.cpp",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.cpp",
+              "RelativeDocumentMoniker": "MyFae.cpp",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.cpp",
+              "RelativeToolTip": "MyFae.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-27T18:18:30.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menus.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.h",
+              "RelativeDocumentMoniker": "Menus.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Menus.h",
+              "RelativeToolTip": "Menus.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-26T21:22:04.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Events.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.h",
+              "RelativeDocumentMoniker": "Events.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\Events.h",
+              "RelativeToolTip": "Events.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-26T21:19:52.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyBuddy.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.h",
+              "RelativeDocumentMoniker": "MyBuddy.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyBuddy.h",
+              "RelativeToolTip": "MyBuddy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-26T21:22:05.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MyFae.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.h",
+              "RelativeDocumentMoniker": "MyFae.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyFae.h",
+              "RelativeToolTip": "MyFae.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-27T01:00:16.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyJackalope.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.h",
+              "RelativeDocumentMoniker": "MyJackalope.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyJackalope.h",
+              "RelativeToolTip": "MyJackalope.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-27T01:00:32.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyOfficeWorker.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.h",
+              "RelativeDocumentMoniker": "MyOfficeWorker.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyOfficeWorker.h",
+              "RelativeToolTip": "MyOfficeWorker.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-27T01:00:33.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyVoid.h",
+              "DocumentMoniker": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.h",
+              "RelativeDocumentMoniker": "MyVoid.h",
+              "ToolTip": "C:\\Users\\evang\\Documents\\WIP\\C\u002B\u002BProjects\\VirtualPetSim\\VirtualPetSim\\MyVoid.h",
+              "RelativeToolTip": "MyVoid.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-27T01:00:34.823Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
